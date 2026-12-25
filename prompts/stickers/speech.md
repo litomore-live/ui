@@ -1,0 +1,1 @@
+Draw a 28 × 24 pixel sticker of a white speech balloon with stepped corners, a short tail at the lower right, a #28163E contour and a #FF5BBD hard offset shadow. Center a hot pink pixel heart inside with a white two-cell glint. Keep clear white space around the heart.

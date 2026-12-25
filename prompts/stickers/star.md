@@ -1,0 +1,1 @@
+Draw a single four-point pixel sparkle on a transparent 12 × 12 grid. Use a narrow two-cell stem, symmetric stepped arms and a bright #FFE574 diamond core surrounded by a thick #28163E outline. Keep the four tips square and equally long.

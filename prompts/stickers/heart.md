@@ -1,0 +1,1 @@
+Draw one small pixel heart sticker on a transparent 16 × 14 grid. Make two even lobes with a centered notch, flat shoulders and stepped diagonals meeting at a short flat tip. Use a dark plum #30203E outline, a #FF76AF pink fill, a short #E4418C lower-right shade and a white L-shaped glint at the upper left.

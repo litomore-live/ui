@@ -1,0 +1,3 @@
+Design a compact audio settings panel. Pair a pixel radio with a voice chat heading. Allow microphone input and chat audio to be switched on independently. Give chat audio a labeled volume slider with a square pink thumb and a tabular percentage. Disable the slider when chat audio is off and keep its previous value.
+
+Start with microphone off, chat audio on and volume 65%. Compare edits to saved settings. Enable Save only for pending changes, support Reset to the last saved values and announce saved or pending status. Keep the demo in memory and never request microphone permission for a visual example.

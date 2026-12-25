@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 14" shape-rendering="crispEdges">
+  <metadata>
+SPDX-License-Identifier: CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+  </metadata>
+  <path fill="#30203e" d="M2 0h5v1h2V0h5v2h2v6h-2v2h-2v2h-2v2H6v-2H4v-2H2V8H0V2h2Z"/>
+  <path fill="#ff76af" d="M2 2h4v1h1v1h2V3h1V2h4v6h-2v2h-2v2H6v-2H4V8H2Z"/>
+  <path fill="#e4418c" d="M12 6h2v2h-2v2h-2v2H6v-2h4V8h2Z"/>
+  <path fill="white" d="M3 3h3v1H4v2H3z"/>
+</svg>

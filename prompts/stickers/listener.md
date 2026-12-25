@@ -1,0 +1,1 @@
+Draw a friendly white pixel cat wearing oversized purple and pink headphones on an 80 × 48 grid. Show the head from the front, triangular ears tucked under the headband, dark dot eyes, a tiny smiling mouth and pink cheeks. Add a mint music note, a tiny pink heart and two yellow sparkles. Use stepped #28163E outlines and a short lavender floor shadow.

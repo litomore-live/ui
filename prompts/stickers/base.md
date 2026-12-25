@@ -1,0 +1,1 @@
+Render a LitoMore Live pixel sticker. Return a single transparent PNG or crisp vector with square pixels and an integer grid. Preserve the full silhouette, flat opaque colors and hard edges. Use nearest-neighbor scaling. Exclude lettering, frames, watermarks, gradients, blur, perspective and extra background objects. Check readability at icon size.

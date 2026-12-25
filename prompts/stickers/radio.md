@@ -1,0 +1,1 @@
+Draw a portable mint radio on a 60 × 36 pixel grid. Use a wide #A0F6E5 case with stepped corners, dark #28163E outlines, a slim white rim highlight and a hot pink hard shadow. Add a dark display with pink waveform bars, three small playback keys, a pink dial and a tiny heart on the speaker.

@@ -1,0 +1,1 @@
+Draw a retro mouse pointer on a transparent 16 × 19 pixel grid. Point the tip toward the top left with a straight vertical left edge, a stepped diagonal edge and a short angled stem. Use a deep #30203E outline, white fill and a few #C5A6FF shadow pixels inside the bottom edge.

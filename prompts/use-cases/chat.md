@@ -1,0 +1,3 @@
+Build a compact live chat panel for a streaming dashboard. Pair the title with a pink LIVE badge. Show the latest three messages with small square pixel avatars, semibold names and wrapping message text. Distinguish the local user's messages with lavender. Keep the composer pinned below the messages with a labeled input and lavender Send button.
+
+Start with two friendly sample messages. Disable Send for blank input. On submit via Enter or tap, append the trimmed message, clear and refocus the field and announce the update politely. Limit messages to 80 characters. Keep this a local demo unless the host provides a chat service.
