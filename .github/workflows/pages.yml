@@ -3,6 +3,22 @@ name: GitHub Pages
 on:
   push:
     branches: [main]
+    paths:
+      - .github/workflows/pages.yml
+      - .env
+      - .env.production
+      - .npmrc
+      - DESIGN.md
+      - artwork/*.svg
+      - index.html
+      - package.json
+      - package-lock.json
+      - prompts/*/*.md
+      - public/**
+      - scripts/**
+      - src/**
+      - tsconfig*.json
+      - vite.config.ts
   workflow_dispatch:
 
 permissions: {}

@@ -5,7 +5,7 @@ Use Node.js 24 or newer. Run `npm ci` and `npm run dev` to start Vite.
 Edit `DESIGN.md` to update the preview, copied design prompt and download. The Foundations swatches read the name and hex columns of its color table. Keep the Chinese names in `src/foundations.tsx` in sync.
 
 1. Write a standalone rule in `prompts/components`. Keep example labels, counts and actions in the preview. The gallery adds the selected settings for Buttons. For scenes, put the task in `prompts/use-cases` and let the gallery append `DESIGN.md`. For stickers, put the subject in `prompts/stickers` and let the gallery append the sticker base prompt.
-2. Add an MIT example in `src/examples.tsx` or an original CC0 sticker in `artwork/`. The root `DESIGN.md` and all prompts use CC0. Keep borrowed artwork in `src/assets` under its existing terms and credit the source in the README.
+2. Add an MIT example in `src/examples.tsx` or an original CC0 sticker in `artwork/`. The root `DESIGN.md` and all prompts use CC0. Keep borrowed artwork in `src/assets` and preserve its license notices.
 3. Register the entry and its English and Chinese labels in `src/catalog.ts`. Its ID must match the Markdown filename without the extension. For stickers, match the license label to the notice embedded in the SVG's `<metadata>`.
 4. Try the control with a keyboard and a narrow viewport. Check that the copied prompt matches the preview and preserves the host project’s behavior. Run `npm test` to lint, type-check, build and test the generated site.
 
@@ -15,9 +15,11 @@ Routes live in `src/pages.ts`. The build replaces the default metadata from `<ti
 
 ## GitHub Actions
 
-[Test](.github/workflows/test.yml) runs `npm test` on Node.js 24 and 26 for pushes and pull requests. The [site tests](test/site.test.mjs) check the sitemap, rendered pages, localized URLs, internal links and sharing images.
+[Test](.github/workflows/test.yml) runs `npm test` on Node.js 24 and 26 for branch pushes and pull requests that affect the site or its checks. The [site tests](test/site.test.mjs) check the sitemap, rendered pages, localized URLs, internal links and sharing images.
 
-Select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**. On pushes to `main`, [GitHub Pages](.github/workflows/pages.yml) runs `npm test` on Node.js 24 with the published base URL and deploys the tested `dist/` directory. Both workflows also support manual runs from the Actions tab.
+Select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**. When site inputs or the deployment workflow change on `main`, [GitHub Pages](.github/workflows/pages.yml) runs `npm test` on Node.js 24 with the published base URL and deploys the tested `dist/` directory. Both workflows also support manual runs from the Actions tab.
+
+Changes limited to the README, contributor guide or social image prompts skip both workflows. The gallery reads `DESIGN.md` and `prompts/*/*.md` at build time, so changes to those files trigger both workflows on `main`.
 
 ## Sharing images
 

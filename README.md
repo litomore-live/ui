@@ -1,6 +1,13 @@
+<a href="https://litomore-live.github.io/ui/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/social-preview.png">
+    <img src="./public/social/opengraph.png" width="100%" alt="LitoMore Live UI — Pastel pixels, one prompt away.">
+  </picture>
+</a>
+
 # LitoMore Live UI
 
-A pixel-inspired design system for AI-assisted development. Bring the style into an existing project using its own controls, language and framework. React powers the interactive gallery.
+[Explore the gallery](https://litomore-live.github.io/ui/) to try pastel pixel UI components and copy prompts for your own web or native app. Keep your existing framework, controls and interactions.
 
 ## Style a project
 
@@ -33,12 +40,4 @@ The gallery code and example components use the [MIT License](LICENSE). Keep the
 
 The [design guide](DESIGN.md), [prompts](prompts/LICENSE) (including configured prompts) and [original stickers](artwork/LICENSE) are dedicated to the public domain under CC0 1.0. You can copy, adapt and share them commercially or privately without attribution.
 
-Each downloadable SVG includes its own notice. The pixel heart and cursor are CC0. The four stickers from blivechat-say retain their MIT notice, even though their prompts are CC0.
-
-## Credits
-
-- The streamer and favicon come from [LitoMore Live Assets](https://github.com/litomore-live/assets) under [CC0](public/licenses/cc0.txt).
-- The brand icon and GitHub mark come from [website](https://github.com/litomore-live/website). The listener, radio, heart bubble and sparkle come from [blivechat-say](https://github.com/litomore-live/blivechat-say). Both projects use the [MIT license](public/licenses/mit.txt).
-- [Cherry Bomb One](https://github.com/satsuyako/CherryBomb) is bundled under the [SIL Open Font License](public/licenses/cherry-bomb-one.txt).
-- The guide preview uses [markdown-to-jsx](public/licenses/markdown-to-jsx.txt).
-- The gallery includes [React, React DOM and Scheduler](public/licenses/react.txt) and [Lucide and Feather icons](public/licenses/lucide.txt).
+Each downloadable SVG includes its own license notice. The pixel heart and cursor are CC0. The other stickers use MIT.

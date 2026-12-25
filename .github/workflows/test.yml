@@ -2,7 +2,28 @@ name: Test
 
 on:
   push:
+    branches: ['**']
+    paths: &test-paths
+      - .github/workflows/test.yml
+      - .github/social-preview.png
+      - .env
+      - .env.production
+      - .npmrc
+      - DESIGN.md
+      - artwork/*.svg
+      - index.html
+      - package.json
+      - package-lock.json
+      - prompts/*/*.md
+      - public/**
+      - scripts/**
+      - src/**
+      - test/**
+      - tsconfig*.json
+      - vite.config.ts
+      - xo.config.js
   pull_request:
+    paths: *test-paths
   workflow_dispatch:
 
 permissions:
