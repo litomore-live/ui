@@ -439,7 +439,7 @@ kbd {
 	grid-template-columns: repeat(3, minmax(0, 1fr));
 	gap: 24px;
 }
-.use-cases .grid {
+.showcase .grid {
 	grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .card {
@@ -474,6 +474,34 @@ kbd {
 }
 .card h3 button {
 	color: #493956;
+}
+.projects {
+	padding-bottom: 8px;
+}
+.projects article {
+	position: relative;
+}
+.projects article:hover,
+.projects article:focus-within {
+	box-shadow: 4px 4px #7943c6;
+}
+.projects article > img {
+	width: 100%;
+	height: auto;
+	border-bottom: var(--border);
+}
+.projects p {
+	margin: 16px 18px 8px;
+	font-size: 16px;
+}
+.projects a {
+	margin: auto 18px 16px;
+	font-weight: 700;
+}
+.projects a::after {
+	content: '';
+	position: absolute;
+	inset: 0;
 }
 .preview {
 	min-height: 145px;
@@ -741,7 +769,7 @@ footer a {
 		border-radius: 3px;
 	}
 	.components .grid,
-	.use-cases .grid {
+	.showcase .grid {
 		grid-template-columns: minmax(0, 1fr);
 	}
 	.stickers .grid {

@@ -9,6 +9,11 @@
 
 [Explore the gallery](https://litomore-live.github.io/ui/) to try pastel pixel UI components and copy prompts for your own web or native app. Keep your existing framework, controls and interactions.
 
+## [Built with LitoMore Live UI](https://litomore-live.github.io/ui/showcase/)
+
+- **[blivechat-say](https://litomore-live.github.io/blivechat-say/)** — Try the text-to-speech console and assign voices to Bilibili Live viewers.
+- **[LitoMore Live](https://litomore.live/)** — Browse stream notes and pick a voice for your chat messages.
+
 ## Style a project
 
 Choose **View DESIGN.md** to read the [design guide](DESIGN.md) in the gallery. Use **Copy Markdown** to paste the full guide into a conversation, or **Download** to save it in your project. The **Copy design prompt** shortcut on the home page copies the same Markdown.
@@ -29,7 +34,7 @@ The [Dialog](src/dialog.tsx) example uses the same window as the design guide. T
 
 ## Build a scene or sticker
 
-- **Use cases** combines a [scene prompt](prompts/use-cases) with the full design guide. The chat and mixer previews use in-memory sample data. They send no messages and leave system audio untouched.
+- The simple examples in **Showcase** combine a [scene prompt](prompts/use-cases) with the full design guide. The chat and mixer previews use in-memory sample data. They send no messages and leave system audio untouched.
 - **Stickers** combines the [pixel art instructions](prompts/stickers/base.md) with a subject such as the [pixel heart](prompts/stickers/heart.md). Use the result in an image generator or download the SVG directly.
 
 See [Contributing](CONTRIBUTING.md) to run the gallery or add examples.

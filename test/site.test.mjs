@@ -8,8 +8,12 @@ import {loadEnv} from 'vite';
 
 const {VITE_SITE_URL: site} = loadEnv('production', process.cwd());
 const base = new URL(site.endsWith('/') ? site : site + '/');
-const sections = ['', 'foundations/', 'use-cases/', 'stickers/'];
+const sections = ['', 'foundations/', 'showcase/', 'stickers/'];
 const routes = sections.flatMap((section) => [section, 'zh-cn/' + section]);
+const projects = new Set([
+	'https://litomore-live.github.io/blivechat-say/',
+	'https://litomore.live/',
+]);
 
 function* elements(node) {
 	if (node.tagName) {
@@ -31,7 +35,8 @@ function missingLinks(tags, url) {
 		.filter(Boolean)
 		.filter((link) => {
 			const target = new URL(link, url);
-			if (target.origin !== base.origin) {
+			// Other GitHub Pages projects can share the gallery's origin.
+			if (target.origin !== base.origin || projects.has(target.href)) {
 				return false;
 			}
 
@@ -93,6 +98,28 @@ for (const route of routes) {
 			'x-default': new URL(section, base).href,
 		});
 		assert.deepEqual(missingLinks(tags, url), []);
+		const links = tags.filter((tag) => tag.tag === 'a').map((tag) => tag.href);
+		assert.deepEqual(
+			links.filter((href) => projects.has(href)),
+			section === 'showcase/' ? [...projects] : [],
+		);
+	});
+}
+
+for (const prefix of ['', 'zh-cn/']) {
+	test('redirect ' + prefix + 'use-cases/ to the localized showcase', () => {
+		const html = readFileSync(
+			path.join('dist', prefix, 'use-cases/index.html'),
+			'utf8',
+		);
+		const tags = [...elements(parse(html))];
+		const target = new URL(prefix + 'showcase/', base);
+		assert.equal(tags.find((tag) => tag.rel === 'canonical').href, target.href);
+		assert.equal(
+			tags.find((tag) => tag['http-equiv'] === 'refresh').content,
+			'0; url=' + target.pathname,
+		);
+		assert.equal(tags.find((tag) => tag.tag === 'a').href, target.pathname);
 	});
 }
 

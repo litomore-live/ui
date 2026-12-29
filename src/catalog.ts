@@ -27,7 +27,7 @@ import listener from './assets/listener.svg';
 export const sections = {
 	foundations: ['Foundations', '设计基础'],
 	components: ['Components', '组件'],
-	'use-cases': ['Use cases', '使用场景'],
+	showcase: ['Showcase', '案例展示'],
 	stickers: ['Stickers', '贴纸'],
 } as const;
 export type Section = keyof typeof sections;
@@ -76,7 +76,7 @@ export const catalog: Record<GallerySection, Entry[]> = {
 			demo: DialogExample,
 		},
 	],
-	'use-cases': [
+	showcase: [
 		{id: 'chat', title: ['Live chat', '直播间'], icon: 'cat', demo: Chat},
 		{
 			id: 'mixer',
@@ -125,7 +125,8 @@ export function promptFor(
 	id: string,
 	button = defaultButton,
 ) {
-	const recipe = prompts['../prompts/' + section + '/' + id + '.md'];
+	const folder = section === 'showcase' ? 'use-cases' : section;
+	const recipe = prompts['../prompts/' + folder + '/' + id + '.md'];
 	if (recipe === undefined || recipe.trim() === '') {
 		throw new Error('Missing prompt for ' + id);
 	}

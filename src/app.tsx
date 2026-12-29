@@ -33,6 +33,10 @@ import streamer from './assets/streamer.webp';
 import speech from './assets/speech.svg';
 import star from './assets/star.svg';
 import listener from './assets/listener.svg';
+import consoleEn from './assets/blivechat-say-en.webp';
+import consoleZh from './assets/blivechat-say-zh.webp';
+import websiteEn from './assets/website-en.webp';
+import websiteZh from './assets/website-zh.webp';
 import './styles.css';
 import './examples.css';
 import './design.css';
@@ -177,6 +181,56 @@ function Hero() {
 	);
 }
 
+function FeaturedProjects() {
+	const t = useText();
+	const projects = [
+		{
+			name: 'blivechat-say',
+			url: 'https://litomore-live.github.io/blivechat-say/',
+			image: t(consoleEn, consoleZh),
+			description: t(
+				'Assign voices to viewers and preview how the console reads live chat.',
+				'为不同观众设置音色，预览弹幕朗读内容。',
+			),
+			action: t('Try the demo', '体验演示'),
+		},
+		{
+			name: 'LitoMore Live',
+			url: 'https://litomore.live/',
+			image: t(websiteEn, websiteZh),
+			description: t(
+				'Browse stream notes and pick a voice for your chat messages.',
+				'浏览开源直播笔记，为自己的弹幕挑选音色。',
+			),
+			action: t('Visit website', '访问网站'),
+		},
+	];
+
+	return (
+		<section className="wrap gallery showcase projects">
+			<div className="row toolbar">
+				<h2 className="row">
+					<img src={star} alt="" />
+					{t('Who’s using it', '谁在用')}
+				</h2>
+			</div>
+			<div className="grid">
+				{projects.map((project) => (
+					<article key={project.url} className="card">
+						<h3 className="row">{project.name}</h3>
+						<img src={project.image} alt="" width="1160" height="790" />
+						<p>{project.description}</p>
+						<a className="row link" href={project.url}>
+							{project.action}
+							<ArrowUpRight size={17} />
+						</a>
+					</article>
+				))}
+			</div>
+		</section>
+	);
+}
+
 function Preview({entry}: {entry: Entry}) {
 	return (
 		<div className="preview">
@@ -286,7 +340,10 @@ function Gallery({section}: {section: GallerySection}) {
 	const [query, setQuery] = useState('');
 	const [detail, setDetail] = useState<Entry>();
 	const searchRef = useRef<HTMLInputElement>(null);
-	const title = t(sections[section][0], sections[section][1]);
+	const title =
+		section === 'showcase'
+			? t('Simple examples', '简单示例')
+			: t(sections[section][0], sections[section][1]);
 	const results = catalog[section].filter((entry) =>
 		[...entry.title, entry.id].some((word) =>
 			word.toLowerCase().includes(query.trim().toLowerCase()),
@@ -405,6 +462,7 @@ export function App({section, isChinese}: Page) {
 			<Header section={section} isChinese={isChinese} />
 			<main>
 				<Hero />
+				{section === 'showcase' && <FeaturedProjects />}
 				{section === 'foundations' ? (
 					<Foundations />
 				) : (

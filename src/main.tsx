@@ -11,7 +11,8 @@ const page =
 
 // Preserve links shared before each section had a directory of its own.
 function followLegacyLink() {
-	const section = navigation.find((key) => '#' + key === location.hash);
+	const hash = location.hash === '#use-cases' ? '#showcase' : location.hash;
+	const section = navigation.find((key) => '#' + key === hash);
 	if (section !== undefined) {
 		location.replace(pagePath(section, page.isChinese) + location.search);
 	}

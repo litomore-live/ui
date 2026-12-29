@@ -13,9 +13,9 @@ const descriptions = {
 		'Explore the LitoMore Live UI palette, typography, spacing, ink outlines and hard shadows. Copy color values and try interactive button states.',
 		'探索 LitoMore Live UI 的像素风设计规范，包括配色、字体、间距、深色描边和硬阴影。点击色块复制色值，试用按钮的交互状态。',
 	],
-	'use-cases': [
-		'Try a live chat panel and an audio mixer built with LitoMore Live UI. Copy a scene prompt to adapt either layout to your own app.',
-		'体验 LitoMore Live UI 的直播聊天面板和音频设置示例，复制场景提示词，把像素风布局用到自己的应用中。',
+	showcase: [
+		'Explore blivechat-say and LitoMore Live, then try the live chat and audio settings examples and copy their design prompts.',
+		'看看 blivechat-say 和 LitoMore Live 如何使用这套设计，再试试直播聊天和音频设置示例，复制场景提示词。',
 	],
 	stickers: [
 		'Browse pixel art stickers for LitoMore Live UI. Download SVGs or copy prompts to draw hearts, sparkles, headphone cats and more.',
@@ -93,6 +93,27 @@ await Promise.all(
 			);
 		await mkdir(directory, {recursive: true});
 		await writeFile(join(directory, 'index.html'), html);
+
+		if (section !== 'showcase') {
+			return;
+		}
+
+		const previous = join(directory, '..', 'use-cases');
+		const redirect = renderToStaticMarkup(
+			<html lang={isChinese ? 'zh-CN' : 'en'}>
+				<head>
+					<meta charSet="utf-8" />
+					<title>{pageTitle({section, isChinese})}</title>
+					<link rel="canonical" href={new URL(path, site).href} />
+					<meta httpEquiv="refresh" content={'0; url=' + path} />
+				</head>
+				<body>
+					<a href={path}>{isChinese ? '案例展示' : 'Showcase'}</a>
+				</body>
+			</html>,
+		);
+		await mkdir(previous, {recursive: true});
+		await writeFile(join(previous, 'index.html'), '<!doctype html>' + redirect);
 	}),
 );
 
