@@ -21,7 +21,9 @@ Use ink on pastel fills. Keep one primary action per group. Pair each status wit
 
 ## Typography
 
-Use system sans for controls and reading. Start with 14–16 for body text, 12–13 for hints, 16–20 bold for panel titles and 24–28 bold for page headings. Make actions semibold or bold. Use line heights of 1.5 for body text and 1.25 for headings. Use tabular numerals for changing values and monospace for code. Reserve Cherry Bomb One for brand lettering. Fall back to a rounded display face or system sans.
+Use system sans for controls and reading. Start with 14–16 for body text, 12–13 for hints, 16–20 bold for panel titles and 24–28 bold for page headings. Make actions semibold or bold. Use line heights of 1.5 for body text and 1.25 for headings. Use tabular numerals for changing values and monospace for code.
+
+Reserve Jersey 10 for brand lettering. Slant it 8° to the right and add a hard pink shadow (#FF5BBD) offset 0.05em right and down. Fall back to a pixel font or system sans.
 
 ## Borders and shadows
 

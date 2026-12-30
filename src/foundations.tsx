@@ -122,8 +122,8 @@ export function Foundations() {
 					title={t('Typography', '字体')}
 					icon="pencil"
 					description={t(
-						'Reserve Cherry Bomb One for branding. Use system sans for labels and tabular digits for live values.',
-						'品牌字使用 Cherry Bomb One。标签用系统无衬线字体，动态数值使用等宽数字。',
+						'Slant Jersey 10 brand lettering 8° to the right and add a hard pink shadow. Use system sans for labels and tabular digits for live values.',
+						'品牌字用 Jersey 10，右倾 8°，配粉色硬阴影。标签用系统无衬线字体，动态数值用等宽数字。',
 					)}
 				>
 					<div className="type-sample">

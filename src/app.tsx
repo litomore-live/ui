@@ -9,7 +9,7 @@ import {
 	Maximize2,
 	Search,
 } from 'lucide-react';
-import '@fontsource/cherry-bomb-one/latin-400.css';
+import '@fontsource/jersey-10/latin-400.css';
 import cursor from '../artwork/cursor.svg';
 import heart from '../artwork/heart.svg';
 import design from '../DESIGN.md?raw';
@@ -137,7 +137,7 @@ function Hero() {
 			<div className="wrap banner">
 				<div className="intro">
 					<h1>
-						LitoMore <span>Live</span> <span>UI</span>
+						<span>LitoMore Live UI</span>
 						<img src={star} alt="" />
 					</h1>
 					<p>

@@ -8,7 +8,7 @@
 	--yellow: #ffe483;
 	--border: 2px solid var(--ink);
 	--shadow: 2px 2px var(--ink);
-	--display: 'Cherry Bomb One', system-ui, sans-serif;
+	--display: 'Jersey 10', system-ui, sans-serif;
 	font:
 		14px/1.5 -apple-system,
 		BlinkMacSystemFont,
@@ -122,15 +122,20 @@ header {
 	justify-content: space-between;
 	font-weight: 650;
 }
+.brand > span,
+h1 span,
+.type-sample div,
+.design-preview h3 {
+	transform: skewX(-8deg);
+	text-shadow: 0.05em 0.05em #ff5bbd;
+}
 .brand {
 	gap: 10px;
-	font: 400 28px/1 var(--display);
-	letter-spacing: -0.8px;
-	padding-bottom: 4px;
+	font: 400 34px/1 var(--display);
 }
 .brand svg {
 	width: 33px;
-	margin-top: 6px;
+	margin-top: 4px;
 }
 .brand span span {
 	color: #8c57c5;
@@ -207,22 +212,15 @@ h1 {
 	position: relative;
 	margin-left: -3px;
 	white-space: nowrap;
-	font: 400 clamp(50px, 5.9vw, 78px)/1.12 var(--display);
-	letter-spacing: -0.025em;
+	font: 400 min(7.5vw, 96px)/0.92 var(--display);
 }
 h1 span {
-	color: #bc96ff;
-	-webkit-text-stroke: 0.056em var(--ink);
-	paint-order: stroke fill;
-	text-shadow: 0.04em 0.045em var(--ink);
-}
-h1 span + span {
-	color: #ff99c5;
+	display: block;
 }
 h1 img {
 	position: absolute;
-	width: 0.37em;
-	right: -0.51em;
+	width: 0.31em;
+	right: -0.42em;
 	top: 0.06em;
 }
 .intro p {
@@ -694,16 +692,13 @@ footer a {
 	.actions {
 		gap: 10px;
 	}
-	h1 {
-		font-size: 5.9vw;
-	}
 }
 @media (max-width: 720px) {
 	.wrap {
 		width: calc(100% - 36px);
 	}
 	.brand {
-		font-size: 23px;
+		font-size: 28px;
 		gap: 7px;
 	}
 	.brand svg {
@@ -733,7 +728,7 @@ footer a {
 		padding: 22px 0 12px;
 	}
 	h1 {
-		font-size: min(10.1vw, 58px);
+		font-size: min(12.5vw, 72px);
 		margin-inline: auto;
 	}
 	.intro p {
@@ -882,7 +877,7 @@ footer a {
 		gap: 9px;
 	}
 	.brand {
-		font-size: 21px;
+		font-size: 25px;
 	}
 }
 @media (max-width: 370px) {
