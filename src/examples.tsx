@@ -16,6 +16,7 @@ import {
 	X,
 } from 'lucide-react';
 import heart from '../artwork/heart.svg';
+import {Sprite} from './art.tsx';
 import {Dialog} from './dialog.tsx';
 import {useText} from './language.tsx';
 import portrait from './assets/streamer.webp';
@@ -307,6 +308,29 @@ export function Notice() {
 			>
 				{open ? <X /> : t('Show notice', '显示通知')}
 			</button>
+		</div>
+	);
+}
+
+export function Icons() {
+	const t = useText();
+	return (
+		<div
+			className="icons"
+			role="img"
+			aria-label={t(
+				'Pixel icons of a window, switch, pencil, tag, cat, sliders, checkbox and bell',
+				'窗口、开关、铅笔、标签、猫、滑块、复选框和铃铛的像素图标',
+			)}
+		>
+			<Sprite name="window" />
+			<Sprite name="toggle" />
+			<Sprite name="pencil" />
+			<Sprite name="tag" />
+			<Sprite name="cat" />
+			<Sprite name="slider" />
+			<Sprite name="check" />
+			<Sprite name="bell" />
 		</div>
 	);
 }

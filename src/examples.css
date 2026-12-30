@@ -217,6 +217,15 @@
 	border: solid var(--ink);
 	border-width: 0 0 2px 2px;
 }
+.icons {
+	display: grid;
+	grid-template-columns: repeat(4, 40px);
+	gap: 16px 20px;
+}
+.icons svg {
+	width: 100%;
+	height: auto;
+}
 .meter {
 	overflow: hidden;
 	height: 16px;

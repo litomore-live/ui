@@ -12,6 +12,7 @@ import {
 	Chat,
 	Checkboxes,
 	DialogExample,
+	Icons,
 	Mixer,
 	Notice,
 	Progress,
@@ -74,6 +75,12 @@ export const catalog: Record<GallerySection, Entry[]> = {
 			title: ['Dialog', '弹窗'],
 			icon: 'window',
 			demo: DialogExample,
+		},
+		{
+			id: 'icons',
+			title: ['Pixel icons', '像素图标'],
+			icon: 'blocks',
+			demo: Icons,
 		},
 	],
 	showcase: [
